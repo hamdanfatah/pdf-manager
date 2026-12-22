@@ -1,0 +1,16 @@
+# PDF Manager - Python dependencies (tested with Python 3.14.3 on Windows 11 x64)
+# Engines (qpdf, Tesseract, jbig2enc, optional Ghostscript) are NOT pip packages:
+#   powershell -ExecutionPolicy Bypass -File scripts\fetch_engines.ps1
+pikepdf==10.18.4                  # MPL-2.0  - PDF structure (libqpdf)
+pypdfium2==5.15.2                 # Apache-2.0/BSD - rendering & text (PDFium)
+ocrmypdf==17.15.1                 # MPL-2.0  - OCR / PDF/A pipeline
+pillow==13.0.0                    # MIT-CMU
+numpy==2.5.5                      # BSD
+opencv-python-headless==5.1.0.95  # Apache-2.0
+RapidFuzz==3.14.7                 # MIT      - OCR text comparison
+fonttools==4.69.1                 # MIT      - subsets of the bundled Liberation fonts (pdfm/fonts, OFL-1.1)
+python-docx==1.2.0                # MIT      - .docx writing/reading (PDF -> Word, verification)
+msoffcrypto-tool==6.1.2           # MIT      - opens password-protected Word files (olefile: BSD)
+pywebview==6.2.1                  # BSD      - desktop window (WebView2)
+pythonnet==3.2.1                  # MIT      - required by pywebview on Windows
+

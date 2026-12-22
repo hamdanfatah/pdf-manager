@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<!-- Everything is local: the policy below blocks every network request. -->
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline' 'unsafe-eval'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF Manager</title>
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="reader.css">
+<link rel="stylesheet" href="editor.css">
+<link rel="stylesheet" href="print.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">PDF</div>
+      <div>
+        <div class="brand-name">PDF Manager</div>
+        <div class="brand-ver" id="brand-ver">memuat…</div>
+      </div>
+    </div>
+    <nav id="nav" aria-label="Alat"></nav>
+    <div class="side-foot"><div id="queue-indicator"></div></div>
+  </aside>
+  <main id="main"></main>
+</div>
+<div id="toast-host" aria-live="polite"></div>
+<div id="modal-host"></div>
+<script src="app.js"></script>
+<script src="reader.js"></script>
+<script src="editor.js"></script>
+<script src="print.js"></script>
+</body>
+</html>

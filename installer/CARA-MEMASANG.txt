@@ -1,0 +1,52 @@
+PDF Manager - cara memasang
+===========================
+
+Yang dibutuhkan
+- Windows 10 atau 11, 64-bit
+- Ruang disk kosong sekitar 600 MB
+- Tidak perlu hak administrator dan tidak perlu internet. Semua proses berjalan di komputer
+  Anda; file PDF tidak dikirim ke mana pun.
+
+Memasang
+1. Klik dua kali file PDF-Manager-<versi>-setup.exe.
+2. Windows mungkin menampilkan "Windows protected your PC" (layar biru SmartScreen).
+   Ini muncul karena installer belum memakai tanda tangan digital berbayar, bukan karena
+   ada masalah. Klik "More info" (Info selengkapnya), lalu "Run anyway" (Tetap jalankan).
+3. Ikuti langkahnya: Berikutnya, Pasang, Selesai. Centang "Buat shortcut di Desktop" bila mau.
+4. Buka "PDF Manager" dari menu Start.
+
+Jika Windows memblokir tanpa tombol "Run anyway"
+  Berarti fitur Smart App Control aktif di komputer Anda. Fitur ini menolak semua aplikasi
+  tanpa tanda tangan digital. Jangan matikan fitur keamanan hanya untuk aplikasi ini;
+  laporkan lewat https://github.com/hamdanfatah/pdf-manager/issues
+
+Memeriksa keaslian file (opsional)
+  Buka Command Prompt di folder installer, lalu jalankan:
+      certutil -hashfile PDF-Manager-<versi>-setup.exe SHA256
+  Hasilnya harus sama persis dengan angka di SHA256SUMS.txt pada halaman Release:
+      https://github.com/hamdanfatah/pdf-manager/releases
+
+Memakai
+- File asli tidak pernah diubah atau ditimpa. Hasil disimpan sebagai file baru di folder
+  yang sama, misalnya "laporan (terkompresi).pdf".
+- Setiap hasil kompresi diperiksa otomatis (struktur, teks, dan keterbacaan OCR) sebelum
+  disimpan. Laporan pemeriksaannya bisa dibuka di aplikasi.
+- Word -> PDF butuh Microsoft Word (atau LibreOffice) yang sudah terpasang di komputer Anda.
+  PDF -> Word tidak butuh Word.
+- Edit PDF: "Tutup putih" dan "Ubah teks" hanya menutupi teks lama. Teks itu masih ada di
+  file dan bisa disalin, jadi jangan dipakai untuk menyembunyikan data rahasia.
+- Cetak: pratinjau di dialog cetak sama dengan hasil cetaknya. Untuk bolak-balik manual,
+  aplikasi mencetak sisi depan dulu, lalu menunjukkan cara membalik kertas.
+
+Memperbarui
+  Unduh installer versi baru dari https://github.com/hamdanfatah/pdf-manager/releases
+  lalu jalankan. Pengaturan dan riwayat tetap tersimpan.
+
+Menghapus
+  Settings > Apps > Installed apps > PDF Manager > Uninstall.
+  Pengaturan dan riwayat di %LOCALAPPDATA%\PDF Manager tidak ikut terhapus; hapus folder itu
+  secara manual bila tidak diperlukan lagi.
+
+Lokasi
+  Program : %LOCALAPPDATA%\Programs\PDF Manager
+  Data    : %LOCALAPPDATA%\PDF Manager  (pengaturan, riwayat, log error)

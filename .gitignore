@@ -1,0 +1,15 @@
+# Lingkungan Python dan cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Hasil build: installer dibagikan lewat GitHub Releases, bukan lewat repo
+build/
+dist/
+
+# Engine biner diunduh ulang oleh scripts/fetch_engines.ps1 (hash SHA-256 disematkan)
+engines/
+
+# Video tutorial terlalu besar untuk git (GitHub menolak file > 100 MiB)
+tutorial/*.mp4

@@ -1,0 +1,5 @@
+# Development and tests: the app's own packages plus the test tools.
+-r requirements.txt
+pytest==9.2.0                     # MIT
+fpdf2==2.9.0                      # LGPL-3.0 - builds test PDFs; also an OCRmyPDF dependency, so it ships with the app
+pefile==2024.8.26                 # MIT      - build check: every DLL the bundle imports is shipped or part of Windows

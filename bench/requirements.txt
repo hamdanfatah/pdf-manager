@@ -1,0 +1,12 @@
+# Benchmark-only environment (NOT the app). Kept separate because PyMuPDF is AGPL-3.0 and is used
+# here only to generate the corpus and as a comparison engine; the app never imports it.
+#   python -m venv bench\.venv && bench\.venv\Scripts\pip install -r bench\requirements.txt
+pymupdf==2.2
+pikepdf==10.18.4
+pypdfium2==5.15.2
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+RapidFuzz==3.14.7
+scikit-image==0.26.0
+fpdf2==2.9.0
